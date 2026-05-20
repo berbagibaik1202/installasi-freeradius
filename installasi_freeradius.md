@@ -377,10 +377,10 @@ INSERT INTO radreply
 VALUES
 ('nana', 'Mikrotik-Group', ':=', 'paket-10m');
 ```
-``` jika error tls setelah mengaktifkan sql commant pada
-tls {
-    ca_file = "/etc/ssl/certs/my_ca.crt"
-} ```
+jika error tls setelah mengaktifkan sql commant pada
+#tls {
+ #   ca_file = "/etc/ssl/certs/my_ca.crt"
+#}
 ---
 
 # 23. Restart FreeRADIUS
