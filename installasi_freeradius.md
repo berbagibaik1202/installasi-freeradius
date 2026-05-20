@@ -262,8 +262,7 @@ sudo apt install -y freeradius-mysql
 # 16. Import Schema Radius
 
 ```bash
-sudo mysql -u root -p radius < \
-/etc/freeradius/3.0/mods-config/sql/main/mysql/schema.sql
+sudo sh -c 'mysql radius < /etc/freeradius/3.0/mods-config/sql/main/mysql/schema.sql'
 ```
 
 ---
